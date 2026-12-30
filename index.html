@@ -4,76 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101323">
+  <meta name="description" content="A little hello and a big welcome to what comes next.">
   <title>Hello, World! — A Little Celebration</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #101323;
-      color: #f8f7ff;
-      font-synthesis: none;
-      text-rendering: optimizeLegibility;
-    }
-    * { box-sizing: border-box; }
-    body {
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-      background:
-        radial-gradient(ellipse at 16% 18%, rgba(112, 91, 255, .18), transparent 32%),
-        radial-gradient(ellipse at 84% 78%, rgba(41, 219, 202, .12), transparent 34%),
-        #101323;
-    }
-    .glow { position: fixed; width: 22rem; aspect-ratio: 1; border-radius: 50%; filter: blur(90px); opacity: .3; pointer-events: none; }
-    .glow.one { background: #7c5cff; top: -12rem; left: -7rem; }
-    .glow.two { background: #00d4c7; right: -12rem; bottom: -13rem; }
-    main {
-      position: relative;
-      width: min(760px, calc(100% - 36px));
-      padding: clamp(36px, 8vw, 76px) clamp(28px, 8vw, 78px) 58px;
-      text-align: center;
-      border: 1px solid rgba(255,255,255,.13);
-      border-radius: 28px;
-      background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
-      box-shadow: 0 32px 100px rgba(0,0,0,.38), inset 0 1px rgba(255,255,255,.1);
-      backdrop-filter: blur(18px);
-      animation: rise .8s cubic-bezier(.2,.75,.25,1) both;
-    }
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 9px;
-      margin-bottom: 25px; padding: 8px 13px;
-      border: 1px solid rgba(255,255,255,.12); border-radius: 99px;
-      color: #c8c6db; background: rgba(255,255,255,.045);
-      font-size: .72rem; font-weight: 650; letter-spacing: .15em; text-transform: uppercase;
-    }
-    .spark { width: 7px; height: 7px; border-radius: 50%; background: #69eedc; box-shadow: 0 0 12px #69eedc; }
-    h1 {
-      margin: 0; font-size: clamp(3.2rem, 10vw, 6.5rem); line-height: .98;
-      letter-spacing: -.075em; font-weight: 760;
-    }
-    h1 span {
-      display: block; padding-bottom: .09em;
-      background: linear-gradient(105deg, #fff 12%, #c8c2ff 48%, #72e6da 92%);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-    }
-    p { max-width: 440px; margin: 24px auto 0; color: #aaaabd; font-size: clamp(1rem, 2vw, 1.12rem); line-height: 1.75; }
-    .rule { width: 42px; height: 2px; margin: 34px auto 0; border-radius: 2px; background: linear-gradient(90deg, #9a83ff, #60e3d8); }
-    footer { margin-top: 25px; color: #77798f; font-size: .78rem; letter-spacing: .04em; }
-    @keyframes rise { from { opacity: 0; transform: translateY(16px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
-  </style>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <div class="glow one" aria-hidden="true"></div>
-  <div class="glow two" aria-hidden="true"></div>
-  <main>
-    <div class="eyebrow"><span class="spark" aria-hidden="true"></span> A small beginning</div>
-    <h1>Hello,<span>World!</span></h1>
-    <p>One little phrase, an entire universe of possibility. Here’s to whatever you make next.</p>
-    <div class="rule" aria-hidden="true"></div>
-    <footer>Made with curiosity ✦</footer>
+  <div class="glow one" aria-hidden="true"></div><div class="glow two" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✦</span> Hello Studio</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main class="page">
+    <section class="hero">
+      <div class="eyebrow"><span class="spark" aria-hidden="true"></span> A small beginning</div>
+      <h1>Hello,<br><span class="gradient">World!</span></h1>
+      <p class="lead">One little phrase, an entire universe of possibility. Welcome to a place for thoughtful ideas, beautiful work, and whatever you make next.</p>
+      <div class="actions"><a class="button primary" href="about.html">Get to know us <span aria-hidden="true">&nbsp;→</span></a><a class="button" href="services.html">Explore services</a></div>
+    </section>
+    <h2 class="section-title">A little of what we do</h2>
+    <section class="cards" aria-label="Featured services">
+      <article class="card"><div class="card-icon" aria-hidden="true">✳</div><h3>Make it clear</h3><p>Turn a big idea into a message people understand and remember.</p></article>
+      <article class="card"><div class="card-icon" aria-hidden="true">⌘</div><h3>Make it beautiful</h3><p>Build a confident visual home for your next chapter.</p></article>
+      <article class="card"><div class="card-icon" aria-hidden="true">↗</div><h3>Make it happen</h3><p>Shape a practical path from first sketch to finished launch.</p></article>
+    </section>
   </main>
+  <footer class="page-footer"><span>Made with curiosity ✦</span><span><a href="about.html">About</a> · <a href="services.html">Services</a> · <a href="contact.html">Contact</a></span></footer>
 </body>
 </html>
